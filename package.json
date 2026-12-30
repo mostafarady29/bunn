@@ -1,0 +1,25 @@
+{
+  "name": "bunn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "بنّ (BUNN) — نقطة بيع كافيه عربية: كاشير، مخزون، مبيعات، وطباعة إيصالات — Node.js + SQLite",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "open": "node server.cjs --open",
+    "test": "node test.cjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "keywords": [
+    "pos",
+    "cafe",
+    "arabic",
+    "rtl",
+    "sqlite",
+    "nodejs",
+    "rest-api"
+  ],
+  "license": "MIT"
+}
